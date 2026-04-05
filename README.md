@@ -12,7 +12,6 @@ Simulates pure quantum states as complex amplitude vectors, supports a full gate
 - **Quantum algorithms** — Grover's search, Deutsch-Jozsa
 - **Noise channels** — phase flip (T₂ dephasing), amplitude damping (T₁), depolarising
 - **Spin-qubit noise study** — Bell-state fidelity degradation under realistic error rates
-- **29 passing unit tests**
 
 ## Project Structure
 
